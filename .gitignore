@@ -1,0 +1,13 @@
+.terraform/
+.terraform.*
+
+*.tfstate
+.tfstate.
+*.tfstate.backup
+
+crash.log
+
+*.tfvars
+*.env
+*.pem
+.terraform.lock.hcl
